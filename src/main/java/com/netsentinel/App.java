@@ -20,7 +20,7 @@ public class App {
         System.out.println("Lancement de NetSentinel...");
 
         // Parsing des logs
-        List<LogEntry> logs = LogParser.parseFile("access_log_attack.txt");
+        List<LogEntry> logs = LogParser.parseFile("access_log_clean.txt");
 
         // Affichage du Dashboard
         Dashboard.afficherStatistiques(logs);
