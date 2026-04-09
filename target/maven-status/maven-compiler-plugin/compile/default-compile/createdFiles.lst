@@ -1,0 +1,13 @@
+com\netsentinel\App.class
+com\netsentinel\core\WhitelistManager.class
+com\netsentinel\detectors\ScanDetector.class
+com\netsentinel\models\Severity.class
+com\netsentinel\detectors\ThreatDetector.class
+com\netsentinel\reports\ReportGenerator.class
+com\netsentinel\core\LogParser.class
+com\netsentinel\detectors\DdosDetector.class
+com\netsentinel\detectors\SqlInjectionDetector.class
+com\netsentinel\models\Alert.class
+com\netsentinel\models\LogEntry.class
+com\netsentinel\detectors\BruteForceDetector.class
+com\netsentinel\core\Dashboard.class

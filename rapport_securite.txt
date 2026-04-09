@@ -1,0 +1,301 @@
+=== RAPPORT DE SECURITE NETSENTINEL ===
+Total Alertes: 265
+
+--- IPs à Bloquer (HIGH / CRITICAL) ---
+91.240.118.50
+198.51.100.11
+198.51.100.10
+91.240.118.51
+203.0.113.50
+203.0.113.51
+45.33.32.156
+109.70.100.30
+
+--- Détail par IP ---
+
+IP: 77.247.181.163
+  [MEDIUM] SCAN_VULNERABILITE - Recherche de chemin sensible : /wp-login.php
+  [MEDIUM] SCAN_VULNERABILITE - Recherche de chemin sensible : /.git/config
+  [MEDIUM] SCAN_VULNERABILITE - Recherche de chemin sensible : /phpmyadmin
+  [MEDIUM] SCAN_VULNERABILITE - Recherche de chemin sensible : /phpmyadmin/index.php
+
+IP: 91.240.118.50
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [MEDIUM] SCAN_VULNERABILITE - Recherche de chemin sensible : /phpmyadmin
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [MEDIUM] SCAN_VULNERABILITE - Recherche de chemin sensible : /phpmyadmin/index.php
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [MEDIUM] SCAN_VULNERABILITE - Recherche de chemin sensible : /admin
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [MEDIUM] SCAN_VULNERABILITE - Recherche de chemin sensible : /admin.php
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [MEDIUM] SCAN_VULNERABILITE - Recherche de chemin sensible : /administrator
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [MEDIUM] SCAN_VULNERABILITE - Recherche de chemin sensible : /solr/admin
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [MEDIUM] SCAN_VULNERABILITE - Recherche de chemin sensible : /admin/login
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [MEDIUM] SCAN_VULNERABILITE - Recherche de chemin sensible : /.env
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [MEDIUM] SCAN_VULNERABILITE - Recherche de chemin sensible : /wp-login.php
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [MEDIUM] SCAN_VULNERABILITE - Recherche de chemin sensible : /.git/config
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [MEDIUM] SCAN_VULNERABILITE - Recherche de chemin sensible : /backup.sql
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [MEDIUM] SCAN_VULNERABILITE - Recherche de chemin sensible : /config.yml
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : nikto/2.5.0
+  [HIGH] SCAN_VULNERABILITE - Scan de répertoires massif (40 erreurs 404)
+
+IP: GLOBAL_NETWORK
+  [CRITICAL] DDOS - DDoS Distribué détecté : 110 req/10s
+  [CRITICAL] DDOS - DDoS Distribué détecté : 294 req/10s
+  [CRITICAL] DDOS - DDoS Distribué détecté : 278 req/10s
+  [CRITICAL] DDOS - DDoS Distribué détecté : 124 req/10s
+
+IP: 198.51.100.11
+  [HIGH] SQL_INJECTION - Tentative SQLi détectée: /login?user=admin'--&pass=x
+  [HIGH] SQL_INJECTION - Tentative SQLi détectée: /login?user=admin'--&pass=x
+  [HIGH] SQL_INJECTION - Tentative SQLi détectée: /login?user=admin'--&pass=x
+
+IP: 198.51.100.10
+  [HIGH] BRUTE_FORCE - Brute-force massif (79 tentatives)
+
+IP: 185.220.101.33
+  [MEDIUM] BRUTE_FORCE - Brute-force suspect (26 tentatives)
+  [MEDIUM] BRUTE_FORCE - Brute-force suspect (18 tentatives)
+
+IP: 91.240.118.51
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [MEDIUM] SCAN_VULNERABILITE - Recherche de chemin sensible : /old//backup.sql
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [MEDIUM] SCAN_VULNERABILITE - Recherche de chemin sensible : /old//admin
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [MEDIUM] SCAN_VULNERABILITE - Recherche de chemin sensible : /old//solr/admin
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [MEDIUM] SCAN_VULNERABILITE - Recherche de chemin sensible : /old//admin/login
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [MEDIUM] SCAN_VULNERABILITE - Recherche de chemin sensible : /old//.env
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [MEDIUM] SCAN_VULNERABILITE - Recherche de chemin sensible : /old//phpmyadmin
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [MEDIUM] SCAN_VULNERABILITE - Recherche de chemin sensible : /old//administrator
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : gobuster/3.6
+  [HIGH] SCAN_VULNERABILITE - Scan de répertoires massif (100 erreurs 404)
+
+IP: 203.0.113.50
+  [HIGH] BRUTE_FORCE - Brute-force massif (120 tentatives)
+
+IP: 203.0.113.51
+  [HIGH] SQL_INJECTION - Tentative SQLi détectée: /login?user=admin'--&pass=x
+  [HIGH] SQL_INJECTION - Tentative SQLi détectée: /search?q=%27%20OR%201%3D1--
+  [HIGH] SQL_INJECTION - Tentative SQLi détectée: /login?user=admin'--&pass=x
+  [HIGH] SQL_INJECTION - Tentative SQLi détectée: /login?user=admin'--&pass=x
+  [HIGH] SQL_INJECTION - Tentative SQLi détectée: /search?q=%27%20OR%201%3D1--
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+  [HIGH] SCAN_VULNERABILITE - Outil de scan détecté : sqlmap/1.7.12#stable (https://sqlmap.org)
+
+IP: 45.33.32.156
+  [HIGH] SQL_INJECTION - Tentative SQLi détectée: /login?user=admin'--&pass=x
+
+IP: 109.70.100.30
+  [CRITICAL] SQL_INJECTION - Tentative SQLi détectée: /login?user=admin'--&pass=x
+  [CRITICAL] SQL_INJECTION - Tentative SQLi détectée: /login?user=admin'--&pass=x
+  [CRITICAL] BRUTE_FORCE - Brute-force suspect (30 tentatives)
+  [CRITICAL] SCAN_VULNERABILITE - Recherche de chemin sensible : /administrator
+  [CRITICAL] SCAN_VULNERABILITE - Recherche de chemin sensible : /admin
+  [CRITICAL] SCAN_VULNERABILITE - Recherche de chemin sensible : /backup.sql
+  [CRITICAL] SCAN_VULNERABILITE - Recherche de chemin sensible : /admin
+  [CRITICAL] SCAN_VULNERABILITE - Recherche de chemin sensible : /phpmyadmin
